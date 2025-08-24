@@ -1,8 +1,9 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+<h1>Как ипользовать эту маленькую ui библиотеку.</h1>
+<ol>
+    <li>Скачать компонент архив Button.zip</li>
+    <li>Добавить папку с компонентом в проект</li>
+    <li>Импортировать компонент</li>
+</ol>
+<p><i>Если выпадает ошибка `Failed to resolve import prop-types from src/components/Button/Button.jsx`.</i></p>
+<p>Понадобиться установить библиотеку prop-types</p>
+<code>npm i prop-types</code>
