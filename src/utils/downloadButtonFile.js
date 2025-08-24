@@ -3,37 +3,45 @@ import JSZip from "jszip";
 export default async () => {
   const code = `
 import PropTypes from "prop-types";
-import "./index.css";
-
-function Button({
-children,
-size = "medium",
-variant = "primary",
-isDisabled = false,
-onClick,
-fullWidth = false,
-}) {
-return (
-  <button
-    className={\`button \${size} \${variant} \${fullWidth ? "full-width" : ""} \${isDisabled ? "disabled" : ""}\`}
-    onClick={onClick}
-    disabled={isDisabled}
-  >
-    {children}
-  </button>
-);
-}
+import "./style.css"
 
 Button.propTypes = {
-children: PropTypes.node.isRequired,
-size: PropTypes.oneOf(["small", "medium", "large"]),
-variant: PropTypes.oneOf(["primary", "secondary", "danger", "outline", "gradient"]),
-isDisabled: PropTypes.bool,
-onClick: PropTypes.func,
-fullWidth: PropTypes.bool,
+  children: PropTypes.node.isRequired,
+  size: PropTypes.oneOf(["small", "medium", "large"]),
+  variant: PropTypes.oneOf([
+    "primary",
+    "secondary",
+    "danger",
+    "outline",
+    "gradient",
+  ]),
+  isDisabled: PropTypes.bool,
+  onClick: PropTypes.func,
+  fullWidth: PropTypes.bool,
 };
 
+function Button({
+  children = "Text",
+  size = "medium",
+  variant = "primary",
+  fullWidth = false,
+  isDisabled = false,
+  onClick,
+}) {
+  return (
+    <button
+      className={\`button \${variant} \${size} \${isDisabled ? "disabled" : ""} \${
+        fullWidth ? "full-width" : ""
+      }\`}
+      onClick={onClick}
+    >
+      {children}
+    </button>
+  );
+}
+
 export default Button;
+
   `;
 
   const style = `
