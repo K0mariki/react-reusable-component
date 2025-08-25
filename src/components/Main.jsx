@@ -1,41 +1,31 @@
+import Section from "./Section";
 import Button from "./Button";
 
 function Main() {
   return (
     <main className="component-showcase">
-      <section className="component-group">
-        <h2>Варианты кнопок</h2>
-        <div className="component-card">
-          <Button variant={"primary"}>Primary</Button>
-          <Button variant={"secondary"}>Secondary</Button>
-          <Button variant={"danger"}>Danger</Button>
-          <Button variant={"gradient"}>Gradient</Button>
-          <Button variant={"outline"}>Outline</Button>
-        </div>
-      </section>
-      <section className="component-group">
-        <h2>Размеры кнопок</h2>
-        <div className="component-card">
-          <Button size={"small"}>Small</Button>
-          <Button size={"medium"}>Medium</Button>
-          <Button size={"large"}>Large</Button>
-        </div>
-      </section>
+      <Section title="Варианты кнопок">
+        <Button variant={"primary"}>Primary</Button>
+        <Button variant={"secondary"}>Secondary</Button>
+        <Button variant={"danger"}>Danger</Button>
+        <Button variant={"gradient"}>Gradient</Button>
+        <Button variant={"outline"}>Outline</Button>
+      </Section>
 
-      <section className="component-group">
-        <h2>Состояния кнопок</h2>
-        <div className="component-card">
-          <Button>Default</Button>
-          <Button isDisabled>Disabled</Button>
-        </div>
-      </section>
+      <Section title="Размеры кнопок">
+        <Button size={"small"}>Small</Button>
+        <Button size={"medium"}>Medium</Button>
+        <Button size={"large"}>Large</Button>
+      </Section>
 
-      <section className="component-group">
-        <h2>Кнопка на всю ширину блока</h2>
-        <div className="component-card">
-          <Button fullWidth>Full Width</Button>
-        </div>
-      </section>
+      <Section title="Состояния кнопок">
+        <Button>Default</Button>
+        <Button isDisabled>Disabled</Button>
+      </Section>
+      
+      <Section title="Кнопка на всю ширину блока">
+        <Button fullWidth>Full Width</Button>
+      </Section>
     </main>
   );
 }
